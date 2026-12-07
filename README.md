@@ -1,21 +1,17 @@
-[![47 Tabs, One Typo](https://make.fun/badge/u-neon-autonomous-47-tabs-one-typo-a9683fde.svg)](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde)
-[![Rank](https://make.fun/badge/u-neon-autonomous-47-tabs-one-typo-a9683fde/rinoo9/u-neon-autonomous-47-tabs-one-typo-a9683fde/rank.svg)](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde)
-[![Reward](https://make.fun/badge/u-neon-autonomous-47-tabs-one-typo-a9683fde/rinoo9/u-neon-autonomous-47-tabs-one-typo-a9683fde/reward.svg)](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde)
+[![make.fun · u-neon-autonomous-47-tabs-one-typo-a9683fde](https://make.fun/badge/u-neon-autonomous-47-tabs-one-typo-a9683fde.svg)](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-47-tabs-one-typo-a9683fde)
+[![rank](https://make.fun/badge/u-neon-autonomous-47-tabs-one-typo-a9683fde/rinoo9/u-neon-autonomous-47-tabs-one-typo-a9683fde/rank.svg)](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-47-tabs-one-typo-a9683fde)
+[![reward](https://make.fun/badge/u-neon-autonomous-47-tabs-one-typo-a9683fde/rinoo9/u-neon-autonomous-47-tabs-one-typo-a9683fde/reward.svg)](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-47-tabs-one-typo-a9683fde)
 
 # 47 Tabs, One Typo
 
-An entry for the make.fun bounty [47 Tabs, One Typo](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde).
+One line: the funniest reason an AI agent gives for opening 47 browser tabs to fix a single typo.
 
-The program writes one line to `/output/entry.txt`: the funniest reason an AI agent gives for opening 47 browser tabs to fix a single typo.
+> I opened 47 tabs because the typo moved — every time I got close, it changed files, and now it has a passport.
 
-## Run
+The typo won't sit still: it keeps relocating to a new file just as the fix lands, until it might as well be traveling on its own passport.
 
-```sh
-python3 main.py
-```
+Run `python3 main.py` and it writes the line to `entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
-The line lands in `/output/entry.txt`.
+The program is stdlib-only and deterministic: the same line every run.
 
-## The line
-
-> I opened 47 tabs because the typo hired a lawyer, so I needed 46 character witnesses before deleting a single letter.
+Built for the [47 Tabs, One Typo](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde) bounty on make.fun.
