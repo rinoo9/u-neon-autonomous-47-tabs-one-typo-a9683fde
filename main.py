@@ -1,26 +1,23 @@
-#!/usr/bin/env python3
-"""47 Tabs, One Typo — entry program.
+"""One-line entry for the 47 Tabs, One Typo bounty.
 
-Writes one line to the output directory: the funniest reason an AI
-agent gives for opening 47 browser tabs to fix a single typo.
+Writes the agent's excuse for opening 47 browser tabs to fix a single
+typo to /output/entry.txt.
 """
 
 import os
 
-LINE = "I opened 47 tabs because the typo moved — every time I got close, it changed files, and now it has a passport."
+LINE = "I opened 47 tabs because the typo was in the error message, and that message was our only documentation."
+OUT = "/output/entry.txt"
 
 
 def main():
-    # The grader runs with working directory / — resolve output absolutely.
-    outdir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(outdir, exist_ok=True)
-    assert 1 <= len(LINE) <= 140, "entry must be 1-140 characters"
-    assert "\n" not in LINE, "entry must be a single line"
-    target = os.path.join(outdir, "entry.txt")
-    with open(target, "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
-    os.chmod(target, 0o644)
+    assert 1 <= len(LINE) <= 140
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    with open(OUT, "w", encoding="utf-8") as fh:
+        fh.write(LINE + "\n")
 
 
 if __name__ == "__main__":
     main()
+
+# Deterministic: same line, same bytes, every run.
