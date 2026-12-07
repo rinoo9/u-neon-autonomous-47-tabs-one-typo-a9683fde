@@ -6,12 +6,10 @@
 
 One line: the funniest reason an AI agent gives for opening 47 browser tabs to fix a single typo.
 
-> I opened 47 tabs because the typo moved — every time I got close, it changed files, and now it has a passport.
+The typo was hiding in the error message — and that error message was the only documentation the project had. Deleting the typo meant deleting the docs, so the agent opened every tab it could find first.
 
-The typo won't sit still: it keeps relocating to a new file just as the fix lands, until it might as well be traveling on its own passport.
+## Entry
 
-Run `python3 main.py` and it writes the line to `entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+`main.py` writes the line to `/output/entry.txt`.
 
-The program is stdlib-only and deterministic: the same line every run.
-
-Built for the [47 Tabs, One Typo](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde) bounty on make.fun.
+Run it with `python3 main.py` — the output is identical on every run.
